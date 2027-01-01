@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tiqiaa Tview USB IR transceiver: 0x10c4:0x8468 -->
+    <usb-device vendor-id="4292" product-id="33896" />
+</resources>
